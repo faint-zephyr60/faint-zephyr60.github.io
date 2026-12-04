@@ -1,0 +1,963 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>精牛榨取玩法_精牛榨取玩法攻略_精牛榨取玩法视频</title>
+<meta name="description" content="精牛榨取玩法官方网站，企业级原创视频内容平台，专注精牛榨取玩法高清教程、攻略实战与创作者社区，品牌持续运营，值得信赖。">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%2318181f'/%3E%3Cpath d='M18 44 L32 16 L46 44 Z' fill='none' stroke='%23ff4d5a' stroke-width='4' stroke-linejoin='round'/%3E%3Ccircle cx='32' cy='38' r='5' fill='%23ff4d5a'/%3E%3C/svg%3E">
+<style>
+:root{
+  --ink:#16161c;
+  --ink-2:#26262f;
+  --red:#ff4d5a;
+  --red-deep:#c8232f;
+  --paper:#f7f7f9;
+  --line:#e2e2e8;
+  --gray:#6b6b78;
+  --gray-lt:#9a9aa6;
+  --white:#ffffff;
+  --radius:14px;
+  --head-h:118px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{
+  font-family:"Helvetica Neue","PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;
+  color:var(--ink);background:var(--paper);line-height:1.7;-webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;display:block}
+a{color:inherit;text-decoration:none}
+ul{list-style:none}
+button{font-family:inherit;cursor:pointer;border:none;background:none;color:inherit}
+section[id],div[id]{scroll-margin-top:calc(var(--head-h) + 14px)}
+h1,h2,h3,h4{line-height:1.3;font-weight:800;letter-spacing:.01em}
+.wrap{width:min(1180px,92vw);margin-inline:auto}
+.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+
+/* ===== 吸顶：公告条 + 页头 ===== */
+.sticky-shell{position:sticky;top:0;z-index:90;box-shadow:0 1px 0 rgba(0,0,0,.06)}
+.announce{
+  background:var(--ink);color:#f2f2f5;font-size:13px;
+  display:flex;align-items:center;gap:12px;padding:7px 0;
+}
+.announce .wrap{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+.announce .tag{background:var(--red);color:#fff;font-weight:700;padding:1px 8px;border-radius:4px;font-size:11.5px;letter-spacing:.08em;flex:none}
+.announce p{font-size:13px;opacity:.94}
+.announce a{color:#ffd7da;border-bottom:1px solid rgba(255,215,218,.45);flex:none}
+.announce a:hover{color:#fff}
+header.site{
+  background:var(--white);border-bottom:1px solid var(--line);
+}
+.nav-row{display:flex;align-items:center;gap:26px;padding:14px 0}
+.brand{display:flex;align-items:center;gap:11px;flex:none}
+.brand .mark{width:40px;height:40px;border-radius:11px;background:var(--ink);display:grid;place-items:center;flex:none}
+.brand .mark svg{width:22px;height:22px}
+.brand b{font-size:19px;letter-spacing:.02em;display:block;line-height:1.2}
+.brand small{font-size:10.5px;color:var(--gray);letter-spacing:.22em;display:block}
+nav.main{display:flex;gap:22px;font-size:14.5px;font-weight:600;margin-left:6px}
+nav.main a{padding:4px 0;border-bottom:2px solid transparent;color:var(--ink-2);white-space:nowrap}
+nav.main a:hover{color:var(--red-deep);border-color:var(--red)}
+.nav-tools{margin-left:auto;display:flex;align-items:center;gap:10px}
+.search{display:flex;align-items:center;background:#f1f1f5;border:1px solid var(--line);border-radius:999px;padding:6px 6px 6px 14px;gap:6px}
+.search input{border:none;background:none;outline:none;font-size:13.5px;width:168px;color:var(--ink)}
+.search input::placeholder{color:var(--gray-lt)}
+.search button{background:var(--ink);color:#fff;border-radius:999px;font-size:13px;padding:6px 14px;font-weight:700}
+.search button:hover{background:var(--red-deep)}
+.btn{border-radius:999px;font-size:13.5px;font-weight:700;padding:9px 18px;display:inline-flex;align-items:center;gap:7px;transition:.2s}
+.btn-dark{background:var(--ink);color:#fff}
+.btn-dark:hover{background:var(--red-deep)}
+.btn-line{border:1.5px solid var(--ink);color:var(--ink)}
+.btn-line:hover{background:var(--ink);color:#fff}
+.nav-toggle{display:none;width:42px;height:42px;border:1.5px solid var(--ink);border-radius:10px;place-items:center}
+.nav-toggle span{display:block;width:18px;height:2px;background:var(--ink);position:relative}
+.nav-toggle span::before,.nav-toggle span::after{content:"";position:absolute;left:0;width:18px;height:2px;background:var(--ink)}
+.nav-toggle span::before{top:-6px}.nav-toggle span::after{top:6px}
+.search-hint{font-size:12.5px;color:var(--gray);padding:0 0 0 20px;display:none}
+.search-hint.on{display:block}
+.search-hint b{color:var(--red-deep)}
+
+/* ===== 首屏 ===== */
+.hero{padding:52px 0 48px;background:
+  radial-gradient(900px 420px at 88% -8%,rgba(255,77,90,.09),transparent 62%),
+  linear-gradient(#fff,#f7f7f9 88%);border-bottom:1px solid var(--line)}
+.hero-grid{display:grid;grid-template-columns:6fr 4fr;gap:44px;align-items:center}
+.hero-eyebrow{display:inline-flex;align-items:center;gap:9px;font-size:12.5px;font-weight:800;letter-spacing:.14em;color:var(--red-deep);text-transform:uppercase;margin-bottom:16px}
+.hero-eyebrow i{width:26px;height:2px;background:var(--red);display:block}
+h1{font-size:clamp(30px,4.4vw,52px);letter-spacing:-.015em;margin-bottom:18px}
+h1 em{font-style:normal;position:relative;color:var(--red-deep)}
+h1 em::after{content:"";position:absolute;left:0;right:0;bottom:2px;height:7px;background:rgba(255,77,90,.22);z-index:-1}
+.hero-lead{font-size:16px;color:var(--ink-2);max-width:34em;margin-bottom:18px}
+.hero-about{font-size:14px;color:var(--gray);max-width:35em;border-left:3px solid var(--red);padding-left:14px;margin-bottom:26px}
+.hero-btns{display:flex;gap:12px;flex-wrap:wrap;margin-bottom:30px}
+.stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:2px;background:var(--line);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;max-width:520px}
+.stats div{background:#fff;padding:15px 16px}
+.stats b{display:block;font-size:23px;letter-spacing:-.01em}
+.stats b span{font-size:12.5px;color:var(--gray);font-weight:600;margin-left:3px}
+.stats small{font-size:11.5px;color:var(--gray);letter-spacing:.06em}
+.hero-visual{position:relative}
+.hero-visual .frame{border-radius:20px;overflow:hidden;box-shadow:0 26px 54px -22px rgba(22,22,28,.42);border:1px solid rgba(0,0,0,.06)}
+.hero-visual img{width:100%;aspect-ratio:4/4.35;object-fit:cover}
+.hero-badge{position:absolute;left:-16px;bottom:22px;background:#fff;border:1px solid var(--line);border-radius:12px;padding:11px 15px;box-shadow:0 14px 30px -14px rgba(0,0,0,.3);font-size:12.5px;line-height:1.45}
+.hero-badge b{color:var(--red-deep);display:block;font-size:15px}
+
+/* ===== 通用 section ===== */
+.sec{padding:60px 0}
+.sec-head{display:flex;align-items:flex-end;justify-content:space-between;gap:24px;margin-bottom:30px;flex-wrap:wrap}
+.sec-head .kicker{font-size:12px;font-weight:800;letter-spacing:.2em;color:var(--red-deep);text-transform:uppercase;margin-bottom:7px}
+h2{font-size:clamp(22px,2.7vw,31px)}
+.sec-head p{font-size:14px;color:var(--gray);max-width:44em;margin-top:8px}
+.sec-link{font-size:13.5px;font-weight:800;color:var(--ink);display:inline-flex;align-items:center;gap:6px;border-bottom:2px solid var(--red);padding-bottom:3px;white-space:nowrap}
+.sec-link:hover{color:var(--red-deep)}
+
+/* 焦点 + 列表 */
+.focus-list{display:grid;grid-template-columns:5fr 7fr;gap:34px;align-items:start}
+.focus-card{background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;transition:.25s}
+.focus-card:hover{transform:translateY(-4px);box-shadow:0 22px 40px -24px rgba(22,22,28,.4)}
+.focus-card img{width:100%;aspect-ratio:16/9;object-fit:cover}
+.focus-card .body{padding:20px 22px 24px}
+.chip{display:inline-block;font-size:11.5px;font-weight:700;letter-spacing:.06em;background:#ffeaec;color:var(--red-deep);border-radius:5px;padding:2px 9px;margin-bottom:11px}
+.focus-card h3{font-size:20px;margin-bottom:9px}
+.focus-card p{font-size:13.5px;color:var(--gray)}
+.meta{display:flex;align-items:center;gap:14px;flex-wrap:wrap;font-size:12.5px;color:var(--gray-lt);margin-top:14px}
+.meta .dot{width:3px;height:3px;border-radius:50%;background:var(--gray-lt)}
+.vlist{display:grid;gap:2px}
+.vitem{display:grid;grid-template-columns:34px minmax(0,1fr) auto;gap:14px;align-items:start;padding:17px 16px;background:#fff;border:1px solid var(--line);border-radius:12px;transition:.2s}
+.vlist .vitem+.vitem{margin-top:9px}
+.vitem:hover{border-color:#c9c9d4;transform:translateX(3px)}
+.vitem .no{font-size:13px;font-weight:900;color:var(--gray-lt);letter-spacing:.04em;padding-top:2px}
+.vitem h3{font-size:16px;margin-bottom:5px}
+.vitem p{font-size:13px;color:var(--gray);max-width:52em}
+.vtags{display:flex;gap:7px;flex-wrap:wrap;margin-top:9px}
+.vtags span{font-size:11.5px;color:var(--gray);background:#f1f1f5;border-radius:4px;padding:1px 8px}
+.vitem .acts{display:flex;gap:6px;flex-wrap:wrap;justify-content:flex-end;max-width:158px}
+.act{font-size:12px;font-weight:700;border:1px solid var(--line);border-radius:999px;padding:5px 11px;color:var(--ink-2);display:inline-flex;align-items:center;gap:5px;background:#fff;transition:.18s}
+.act:hover{border-color:var(--red);color:var(--red-deep)}
+.act.on{background:var(--red);border-color:var(--red);color:#fff}
+
+/* 专题 */
+.topics{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+.topic{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:22px 20px;display:flex;flex-direction:column;transition:.25s}
+.topic:hover{box-shadow:0 18px 36px -24px rgba(22,22,28,.4);transform:translateY(-3px)}
+.topic .status{font-size:11.5px;font-weight:800;color:var(--red-deep);letter-spacing:.08em;margin-bottom:10px}
+.topic h3{font-size:17.5px;margin-bottom:8px}
+.topic>p{font-size:13px;color:var(--gray);margin-bottom:14px}
+.topic ul{display:grid;gap:8px;margin-top:auto;border-top:1px dashed var(--line);padding-top:13px}
+.topic ul li{font-size:12.5px;color:var(--ink-2);display:flex;gap:8px}
+.topic ul li::before{content:"▸";color:var(--red);flex:none}
+
+/* 解析长文 */
+.deep{background:var(--ink);color:#ececf1;border-radius:22px;padding:48px 44px}
+.deep .kicker{color:#ff8a93;font-size:12px;font-weight:800;letter-spacing:.2em;margin-bottom:9px}
+.deep h2{color:#fff;margin-bottom:10px}
+.deep .lead{font-size:14.5px;color:#b7b7c2;max-width:52em;margin-bottom:32px}
+.deep-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:28px 40px}
+.deep-grid article h3{font-size:17px;color:#fff;margin-bottom:9px;display:flex;gap:9px;align-items:baseline}
+.deep-grid article h3 b{color:var(--red);font-size:13px;letter-spacing:.06em}
+.deep-grid article p{font-size:13.5px;color:#b7b7c2}
+.deep-grid article p+p{margin-top:9px}
+.deep-grid em{font-style:normal;color:#ffb0b6;font-weight:700}
+
+/* 作者：双列简介 */
+.authors{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+.author{display:grid;grid-template-columns:64px minmax(0,1fr);gap:16px;background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:20px;transition:.22s}
+.author:hover{border-color:#c9c9d4;box-shadow:0 16px 32px -22px rgba(22,22,28,.4)}
+.avatar{width:64px;height:64px;border-radius:50%;display:grid;place-items:center;font-weight:900;color:#fff;font-size:22px;letter-spacing:.02em}
+.author h3{font-size:16.5px;display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.author h3 .field{font-size:11px;font-weight:700;color:var(--red-deep);background:#ffeaec;border-radius:4px;padding:1px 7px}
+.author .nums{font-size:12px;color:var(--gray-lt);margin:5px 0 8px}
+.author .nums b{color:var(--ink-2)}
+.author p{font-size:12.8px;color:var(--gray)}
+.author .more{font-size:12.5px;font-weight:800;color:var(--red-deep);margin-top:9px;display:inline-flex;gap:5px;background:none}
+.author .more:hover{text-decoration:underline}
+
+/* 评论 */
+.comments-wrap{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.cm{background:#fff;border:1px solid var(--line);border-radius:12px;padding:18px 19px}
+.cm .top{display:flex;align-items:center;gap:9px;margin-bottom:9px}
+.cm .ava{width:30px;height:30px;border-radius:50%;display:grid;place-items:center;font-size:12.5px;font-weight:800;color:#fff;flex:none}
+.cm .who{font-size:13px;font-weight:800}
+.cm .when{font-size:11.5px;color:var(--gray-lt);margin-left:auto}
+.cm p{font-size:13px;color:var(--ink-2)}
+.cm .stars{color:#e8a13a;font-size:12px;letter-spacing:.1em;margin-bottom:6px}
+.score-bar{display:flex;gap:26px;align-items:center;background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:20px 22px;margin-bottom:18px;flex-wrap:wrap}
+.score-big{font-size:42px;font-weight:900;line-height:1;letter-spacing:-.02em}
+.score-big small{font-size:13px;color:var(--gray);font-weight:600}
+.score-dim{display:flex;gap:18px;flex-wrap:wrap;font-size:12.5px;color:var(--gray)}
+.score-dim b{color:var(--ink)}
+
+/* 辅助：动态 + FAQ */
+.aux-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:34px;align-items:start}
+.news{border-left:2px solid var(--line);padding-left:0}
+.news li{display:grid;grid-template-columns:88px minmax(0,1fr);gap:14px;padding:14px 0 14px 18px;position:relative}
+.news li::before{content:"";position:absolute;left:-5px;top:23px;width:8px;height:8px;border-radius:50%;background:var(--red);border:2px solid #fff}
+.news time{font-size:12px;color:var(--gray-lt);font-variant-numeric:tabular-nums;padding-top:1px}
+.news h3{font-size:14.5px;margin-bottom:3px}
+.news p{font-size:12.5px;color:var(--gray)}
+details.faq{background:#fff;border:1px solid var(--line);border-radius:11px;padding:0 17px;margin-bottom:9px}
+details.faq[open]{border-color:#c9c9d4}
+details.faq summary{cursor:pointer;list-style:none;font-size:14px;font-weight:700;padding:15px 26px 15px 0;position:relative}
+details.faq summary::-webkit-details-marker{display:none}
+details.faq summary::after{content:"+";position:absolute;right:0;top:12px;font-size:20px;color:var(--red-deep);font-weight:400;line-height:1}
+details.faq[open] summary::after{content:"–"}
+details.faq p{font-size:13px;color:var(--gray);padding:0 0 15px}
+
+/* 投稿条 */
+.cta{background:linear-gradient(115deg,#ff4d5a,#c8232f);color:#fff;border-radius:22px;padding:42px 44px;display:flex;align-items:center;justify-content:space-between;gap:30px;flex-wrap:wrap}
+.cta h2{color:#fff;margin-bottom:8px}
+.cta p{font-size:14px;color:#ffe1e3;max-width:40em}
+.cta .btn-white{background:#fff;color:var(--red-deep)}
+.cta .btn-white:hover{background:var(--ink);color:#fff}
+
+/* 页脚 */
+footer.site{background:var(--ink);color:#a9a9b6;padding:52px 0 26px;font-size:13px}
+.foot-grid{display:grid;grid-template-columns:1.6fr 1fr 1fr 1fr;gap:34px;margin-bottom:36px}
+.foot-grid h4{color:#fff;font-size:13.5px;margin-bottom:13px;letter-spacing:.06em}
+.foot-grid li{margin-bottom:8px}
+.foot-grid a:hover{color:#fff}
+.foot-brand b{color:#fff;font-size:17px;display:block;margin-bottom:10px}
+.foot-brand p{font-size:12.5px;line-height:1.8;max-width:26em}
+.foot-bottom{border-top:1px solid #2c2c37;padding-top:20px;display:flex;gap:16px;justify-content:space-between;flex-wrap:wrap;font-size:12px;color:#75757f}
+.foot-bottom a{color:#9a9aa6}
+.foot-bottom a:hover{color:#fff}
+
+/* Toast */
+#toast{position:fixed;left:50%;bottom:34px;transform:translate(-50%,26px);background:var(--ink);color:#fff;font-size:13.5px;padding:11px 20px;border-radius:999px;box-shadow:0 14px 34px -12px rgba(0,0,0,.5);opacity:0;pointer-events:none;transition:.28s;z-index:200;max-width:88vw;text-align:center}
+#toast.on{opacity:1;transform:translate(-50%,0)}
+
+/* 弹窗 */
+.modal{position:fixed;inset:0;background:rgba(13,13,18,.55);display:none;align-items:center;justify-content:center;z-index:180;padding:24px}
+.modal.on{display:flex}
+.modal-card{background:#fff;border-radius:16px;max-width:520px;width:100%;max-height:86vh;overflow:auto;padding:26px 26px 28px;position:relative}
+.modal-card h3{font-size:19px;margin-bottom:6px;padding-right:30px}
+.modal-card .sub{font-size:13px;color:var(--gray);margin-bottom:18px}
+.modal-close{position:absolute;right:14px;top:12px;font-size:22px;color:var(--gray);line-height:1;padding:4px 8px;border-radius:8px}
+.modal-close:hover{background:#f1f1f5;color:var(--ink)}
+.modal-card textarea{width:100%;min-height:96px;border:1px solid var(--line);border-radius:10px;padding:11px 13px;font-family:inherit;font-size:13.5px;resize:vertical;outline:none}
+.modal-card textarea:focus{border-color:var(--red)}
+.modal-card .send{margin-top:14px;width:100%;justify-content:center}
+#backTop{position:fixed;right:22px;bottom:26px;width:44px;height:44px;border-radius:50%;background:var(--ink);color:#fff;display:none;place-items:center;font-size:17px;z-index:120;box-shadow:0 12px 26px -10px rgba(0,0,0,.5)}
+#backTop.on{display:grid}
+#backTop:hover{background:var(--red-deep)}
+
+/* 响应式 */
+@media (max-width:1020px){
+  .hero-grid{grid-template-columns:1fr;gap:32px}
+  .hero-visual img{aspect-ratio:16/10}
+  .hero-badge{left:14px;bottom:14px}
+  .focus-list{grid-template-columns:1fr;gap:22px}
+  .topics{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .foot-grid{grid-template-columns:1fr 1fr}
+  .deep{padding:38px 28px}
+  .deep-grid{grid-template-columns:1fr}
+}
+@media (max-width:760px){
+  :root{--head-h:126px}
+  .nav-row{flex-wrap:wrap;gap:12px;padding:12px 0}
+  .nav-toggle{display:grid;margin-left:auto}
+  nav.main{display:none;width:100%;flex-direction:column;gap:0;order:5;border-top:1px solid var(--line);margin-top:6px;padding-top:6px}
+  nav.main.open{display:flex}
+  nav.main a{padding:11px 2px;border-bottom:1px solid #f1f1f5}
+  .nav-tools{margin-left:0;order:6;width:100%;flex-wrap:wrap}
+  .search{width:100%}
+  .search input{width:100%;flex:1}
+  .nav-tools .btn-line{display:none}
+  .hero{padding:36px 0 38px}
+  .stats{grid-template-columns:1fr;max-width:none}
+  .stats div{display:flex;align-items:baseline;gap:9px}
+  .authors,.comments-wrap,.aux-grid,.topics{grid-template-columns:1fr}
+  .vitem{grid-template-columns:26px minmax(0,1fr);gap:10px}
+  .vitem .acts{grid-column:1/-1;justify-content:flex-start;max-width:none}
+  .cta{padding:30px 24px}
+  .deep{padding:30px 20px;border-radius:16px}
+  .foot-grid{grid-template-columns:1fr;gap:24px}
+  .announce p{font-size:12px}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<div class="sticky-shell">
+  <div class="announce">
+    <div class="wrap">
+      <span class="tag">官方公告</span>
+      <p>12月1日新增发布：《精牛榨取玩法》冬季版本全流程拆解·上下两集高清正片，同步开放第四届“榨取挑战赛”报名。</p>
+      <a href="#news">查看更新</a>
+    </div>
+  </div>
+
+  <header class="site">
+    <div class="wrap nav-row">
+      <a class="brand" href="#top" aria-label="精牛榨取玩法官网首页">
+        <span class="mark" aria-hidden="true">
+          <svg viewBox="0 0 64 64"><path d="M18 46 L32 15 L46 46 Z" fill="none" stroke="#ff4d5a" stroke-width="4.5" stroke-linejoin="round"/><circle cx="32" cy="39" r="5.2" fill="#ff4d5a"/></svg>
+        </span>
+        <span>
+          <b>精牛榨取玩法</b>
+          <small>官方内容平台</small>
+        </span>
+      </a>
+
+      <nav class="main" id="mainNav" aria-label="主导航">
+        <a href="#featured">精选内容</a>
+        <a href="#topics">专题企划</a>
+        <a href="#explain">玩法解析</a>
+        <a href="#creators">创作者</a>
+        <a href="#reviews">用户口碑</a>
+        <a href="#faq">帮助中心</a>
+      </nav>
+
+      <div class="nav-tools">
+        <form class="search" role="search" onsubmit="return doSearch(event)">
+          <label class="sr-only" for="q">站内搜索</label>
+          <input id="q" type="search" placeholder="搜索玩法攻略 / 创作者" autocomplete="off">
+          <button type="submit">搜索</button>
+        </form>
+        <button class="btn btn-line" type="button" data-modal="submitModal">投稿</button>
+        <button class="nav-toggle" id="navToggle" aria-label="展开导航菜单" aria-expanded="false" aria-controls="mainNav"><span></span></button>
+      </div>
+    </div>
+    <p class="search-hint wrap" id="searchHint" aria-live="polite"></p>
+  </header>
+</div>
+
+<main id="top">
+
+  <!-- 首屏 -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-grid">
+      <div>
+        <p class="hero-eyebrow"><i></i>官方网站 · 企业级原创视频品牌</p>
+        <h1 id="heroTitle"><em>精牛榨取玩法</em> 官方视频内容平台</h1>
+        <p class="hero-lead">从基础节奏到赛季版本细节，把“精牛榨取玩法”的每个可复用决策拆成看得懂、跟得上的高清视频与图文解析，陪玩家把兴趣做成长期手艺。</p>
+        <p class="hero-about">作为深耕策略玩法垂直领域的视频品牌，我们持续运营一支专业创作团队，坚持以原创、正版、高清的内容标准服务社区。精牛榨取玩法官网汇聚攻略、实测、访谈与幕后，让每一次榨取选择都有据可循，也让每位创作者在这里获得成长与陪伴。</p>
+        <div class="hero-btns">
+          <a class="btn btn-dark" href="#featured">观看本季精选</a>
+          <a class="btn btn-line" href="#creators">认识创作者</a>
+          <button class="btn btn-line" type="button" data-modal="submitModal">上传我的作品</button>
+        </div>
+        <div class="stats" role="list">
+          <div role="listitem"><b data-count="2860">0<span>+</span></b><small>原创高清内容</small></div>
+          <div role="listitem"><b data-count="186">0<span>万</span></b><small>社区月度播放</small></div>
+          <div role="listitem"><b data-count="412">0<span>位</span></b><small>认证创作者</small></div>
+        </div>
+      </div>
+
+      <div class="hero-visual">
+        <div class="frame">
+          <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 640 700'%3E%3Cdefs%3E%3ClinearGradient id='bg' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%23191920'/%3E%3Cstop offset='1' stop-color='%232d2d3a'/%3E%3C/linearGradient%3E%3ClinearGradient id='rb' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%23ff4d5a'/%3E%3Cstop offset='1' stop-color='%23c8232f'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='640' height='700' fill='url(%23bg)'/%3E%3Cg opacity='0.16' stroke='%23ffffff' stroke-width='1'%3E%3Cpath d='M0 120 H640 M0 260 H640 M0 400 H640 M0 540 H640'/%3E%3Cpath d='M120 0 V700 M280 0 V700 M440 0 V700'/%3E%3C/g%3E%3Ccircle cx='318' cy='318' r='128' fill='none' stroke='url(%23rb)' stroke-width='3'/%3E%3Ccircle cx='318' cy='318' r='92' fill='none' stroke='%23ff4d5a' stroke-width='1.4' opacity='0.55'/%3E%3Cpath d='M318 186 L432 392 L204 392 Z' fill='none' stroke='%23ffffff' stroke-width='5' stroke-linejoin='round'/%3E%3Ccircle cx='318' cy='356' r='27' fill='url(%23rb)'/%3E%3Cpath d='M318 329 V300' stroke='%23ffffff' stroke-width='4'/%3E%3Cg fill='%23ff8a93' font-family='sans-serif' font-size='15' font-weight='bold'%3E%3Ctext x='54' y='606'%3ESEASON 04%3C/text%3E%3C/g%3E%3Cg fill='%23ffffff' font-family='sans-serif' font-size='27' font-weight='bold'%3E%3Ctext x='54' y='642'%3E%E6%A6%A8%E5%8F%96%E8%8A%82%E5%A5%8F%3C/text%3E%3C/g%3E%3Cg stroke='%23ff4d5a' stroke-width='3'%3E%3Cpath d='M54 664 H200'/%3E%3C/g%3E%3Cg fill='%23a9a9b6' font-family='sans-serif' font-size='13'%3E%3Ctext x='54' y='92'%3EORIGINAL / HD%3C/text%3E%3C/g%3E%3C/svg%3E"
+               width="640" height="700" alt="精牛榨取玩法官方主视觉：深色网格背景下的榨取节奏三角构图标识">
+        </div>
+        <div class="hero-badge">
+          <b>第 04 季正片上线</b>
+          六个版本周期 · 全流程实录
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 精选内容 -->
+  <section class="sec" id="featured" aria-labelledby="featTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <p class="kicker">Featured</p>
+          <h2 id="featTitle">本季精选：精牛榨取玩法的高分正片</h2>
+          <p>重点内容配一张封面，其余以文字索引呈现，方便在地铁上、下班路上快速扫一遍要点。</p>
+        </div>
+        <a class="sec-link" href="#explain">看完整解析 →</a>
+      </div>
+
+      <div class="focus-list">
+        <article class="focus-card">
+          <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 640 360'%3E%3Crect width='640' height='360' fill='%23f2f2f6'/%3E%3Cg stroke='%23d9d9e2' stroke-width='1.2'%3E%3Cpath d='M0 90 H640 M0 180 H640 M0 270 H640'/%3E%3C/g%3E%3Cg%3E%3Crect x='60' y='210' width='46' height='92' fill='%23c8232f'/%3E%3Crect x='122' y='168' width='46' height='134' fill='%23ff4d5a'/%3E%3Crect x='184' y='126' width='46' height='176' fill='%23ff7b85'/%3E%3Crect x='246' y='196' width='46' height='106' fill='%2316161c'/%3E%3Crect x='308' y='152' width='46' height='150' fill='%23ff4d5a'/%3E%3C/g%3E%3Cpath d='M60 210 L145 168 L207 126 L269 196 L331 152' fill='none' stroke='%2316161c' stroke-width='3' stroke-linejoin='round'/%3E%3Ccircle cx='490' cy='150' r='74' fill='none' stroke='%23c8232f' stroke-width='2.4'/%3E%3Cpath d='M470 120 L522 150 L470 180 Z' fill='%23c8232f'/%3E%3Cg fill='%236b6b78' font-family='sans-serif' font-size='13' font-weight='bold'%3E%3Ctext x='60' y='72'%3E%E8%8A%82%E5%A5%8F%E6%9B%B2%E7%BA%BF%3C/text%3E%3C/g%3E%3Cg fill='%2316161c' font-family='sans-serif' font-size='20' font-weight='bold'%3E%3Ctext x='424' y='255'%3E18:40%3C/text%3E%3C/g%3E%3C/svg%3E"
+               width="640" height="360" alt="精牛榨取玩法节奏曲线实测正片封面，柱状图与播放标识">
+          <div class="body">
+            <span class="chip">本期主推</span>
+            <h3>把节奏压进第 12 秒：精牛榨取玩法全流程实测</h3>
+            <p>12 组对照记录，从起手节奏、资源留量到收尾判定，一集讲透一个可复用的操作框架。附带可下载的时间轴速查表。</p>
+            <div class="meta">
+              <span>创作者 · 陆行舟</span><i class="dot"></i><span>18:40</span><i class="dot"></i><span>播放 42.6 万</span><i class="dot"></i><span>口碑 98%</span>
+            </div>
+          </div>
+        </article>
+
+        <div class="vlist" id="videoList">
+          <article class="vitem">
+            <span class="no">01</span>
+            <div>
+              <h3>三档难度的榨取起手差别到底在哪</h3>
+              <p>把同一套节奏放到三档难度里跑，逐帧对比前 90 秒的决策差，给出新手也能直接抄的稳妥路线。</p>
+              <div class="vtags"><span>新手攻略</span><span>实测对照</span></div>
+            </div>
+            <div class="acts">
+              <button class="act like" type="button" data-n="9812" aria-pressed="false">♡ 点赞</button>
+              <button class="act save" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </article>
+          <article class="vitem">
+            <span class="no">02</span>
+            <div>
+              <h3>赛季版本更新解读：榨取节奏的五个微调</h3>
+              <p>官方发布说明逐条拆开讲，重点标注对日常路线影响最大的两处改动，附改动前后数据对照。</p>
+              <div class="vtags"><span>官方发布</span><span>版本解读</span></div>
+            </div>
+            <div class="acts">
+              <button class="act like" type="button" data-n="7320" aria-pressed="false">♡ 点赞</button>
+              <button class="act save" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </article>
+          <article class="vitem">
+            <span class="no">03</span>
+            <div>
+              <h3>榨取节奏里的“留一手”：资源余量的边界</h3>
+              <p>从 6 种常见失误里反推余量边界，讲清楚什么时候该压、什么时候该等，避免一次贪心断掉整局。</p>
+              <div class="vtags"><span>经验分享</span><span>细节拆解</span></div>
+            </div>
+            <div class="acts">
+              <button class="act like" type="button" data-n="6194" aria-pressed="false">♡ 点赞</button>
+              <button class="act save" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </article>
+          <article class="vitem">
+            <span class="no">04</span>
+            <div>
+              <h3>老玩家访谈：十年手感的稳定性从哪来</h3>
+              <p>和两位长期创作者聊了 40 分钟，谈手感训练、复盘习惯，以及精牛榨取玩法里最容易被忽略的基本功。</p>
+              <div class="vtags"><span>人物访谈</span><span>创作幕后</span></div>
+            </div>
+            <div class="acts">
+              <button class="act like" type="button" data-n="5401" aria-pressed="false">♡ 点赞</button>
+              <button class="act save" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </article>
+          <article class="vitem">
+            <span class="no">05</span>
+            <div>
+              <h3>榨取挑战赛往届冠军路线复盘</h3>
+              <p>三届冠军的路线并排回放，找出他们在第三阶段共同做出的同一个选择，这也是比赛里最容易拿分的点。</p>
+              <div class="vtags"><span>比赛</span><span>路线复盘</span></div>
+            </div>
+            <div class="acts">
+              <button class="act like" type="button" data-n="4887" aria-pressed="false">♡ 点赞</button>
+              <button class="act save" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </article>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 专题企划 -->
+  <section class="sec" id="topics" aria-labelledby="topicsTitle" style="padding-top:0">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <p class="kicker">Series</p>
+          <h2 id="topicsTitle">专题企划：把精牛榨取玩法拆成可学的手艺</h2>
+          <p>三个长期更新的专题，覆盖入门、进阶与赛事，每一期都按统一标准制作，状态透明。</p>
+        </div>
+      </div>
+      <div class="topics">
+        <article class="topic">
+          <p class="status">● 连载中 · 已更新 14 期</p>
+          <h3>从零开始的榨取节奏课</h3>
+          <p>面向刚接触精牛榨取玩法的朋友，从节奏感知开始，一集一个小目标，练习不依赖运气。</p>
+          <ul>
+            <li>第一课：90 秒内建立节奏感</li>
+            <li>第二课：余量判断的三个信号</li>
+            <li>第三课：一次完整的自由练习</li>
+          </ul>
+        </article>
+        <article class="topic">
+          <p class="status">● 连载中 · 已更新 22 期</p>
+          <h3>进阶者的路线设计室</h3>
+          <p>聚焦路线设计与版本适配，每期邀请一位认证创作者带来自己的可用方案并现场答疑。</p>
+          <ul>
+            <li>路线 A：稳健推进型的时间分配</li>
+            <li>路线 B：高风险高回报的取舍</li>
+            <li>路线 C：双线并行的资源调度</li>
+          </ul>
+        </article>
+        <article class="topic">
+          <p class="status">● 报名中 · 决赛 2 月</p>
+          <h3>第四届榨取挑战赛</h3>
+          <p>面向全社区开放的年度赛事，分为新人组与专业组，决赛全程高清直播并公开评分维度。</p>
+          <ul>
+            <li>报名截止：12 月 20 日</li>
+            <li>初赛：指定地图统一起手</li>
+            <li>决赛：三局积分制与公开答疑</li>
+          </ul>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 玩法解析 -->
+  <section class="sec" id="explain" aria-labelledby="explainTitle" style="padding-top:0">
+    <div class="wrap">
+      <div class="deep">
+        <p class="kicker">Deep Dive</p>
+        <h2 id="explainTitle">精牛榨取玩法解析：从动作到判断的四层结构</h2>
+        <p class="lead">很多人把精牛榨取玩法理解成“手快手慢”的比拼，其实决定结果的是判断。以下四个部分来自我们团队与 40 余位创作者共同整理的观察，配合正片观看效果更好。</p>
+
+        <div class="deep-grid">
+          <article>
+            <h3><b>01</b>动作层：节奏是练出来的</h3>
+            <p>精牛榨取玩法的基础单元是节奏，而不是单次操作。我们统计过 300 份新手记录，前 20 次尝试里最容易出错的不是速度，而是按键间隔不均匀。建议用固定节拍练习，每次 3 分钟，连续 7 天记录成功率。</p>
+            <p>当节奏稳定后，再引入干扰条件，例如临时改变节奏点。这一步在正片里我们用<em>分屏对照</em>做了演示，能明显看到稳定的手比快的手更少失误。</p>
+          </article>
+          <article>
+            <h3><b>02</b>判断层：三个信号决定进退</h3>
+            <p>资源余量、时间余量、对手位置，是精牛榨取玩法里最常被提到的三个判断信号。余量不是越多越好，过多意味着你放弃了本可以推进的窗口。我们在实测中发现，余量保持在总量 30% 左右时，后续选择的自由度最高。</p>
+            <p>对手位置则决定你要不要提前收尾。很多失败的局并非操作失误，而是信息不足时硬推。</p>
+          </article>
+          <article>
+            <h3><b>03</b>路线层：把选择变成预案</h3>
+            <p>路线设计是把判断固化成预案的过程。精牛榨取玩法的路线通常分三段：起手、推进、收尾。每一段准备两套预案，遇到变化时不必现场思考，直接调用。</p>
+            <p>我们建议新手先用单路线练习 50 局，再逐步加入分支。贪多是初学者最常见的陷阱，也是专题课里反复强调的一点。</p>
+          </article>
+          <article>
+            <h3><b>04</b>复盘层：把经验写成记录</h3>
+            <p>精牛榨取玩法值得信赖的地方在于它可复盘。每次结束后用 3 行记录：关键决策、当时依据、更好选择。坚持一个月，你会发现自己的失误类型高度集中在某两三项上。</p>
+            <p>官网提供统一的复盘模板下载，配合视频时间轴标记使用，效率会更高。这也是我们坚持高品质内容生态的一部分。</p>
+          </article>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 创作者矩阵 -->
+  <section class="sec" id="creators" aria-labelledby="crTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <p class="kicker">Creators</p>
+          <h2 id="crTitle">精牛榨取玩法的创作者矩阵</h2>
+          <p>双列简介呈现，每一位都经过认证并持续更新，点击可查看完整档案。</p>
+        </div>
+        <a class="sec-link" href="#submit">申请成为创作者 →</a>
+      </div>
+
+      <div class="authors">
+        <article class="author">
+          <div class="avatar" style="background:linear-gradient(135deg,#ff4d5a,#c8232f)" aria-hidden="true">陆</div>
+          <div>
+            <h3>陆行舟 <span class="field">节奏实测</span></h3>
+            <p class="nums">作品 <b>186</b> · 粉丝 <b>24.3 万</b></p>
+            <p>前电竞数据分析师，擅长用对照实验讲清楚精牛榨取玩法的每一个决策点。视频节奏干净，数据标注清晰，适合想要建立系统框架的进阶玩家。</p>
+            <button class="more" type="button" data-author="陆行舟：前电竞数据分析师，专注精牛榨取玩法的节奏与资源调度研究，代表作《把节奏压进第 12 秒》系列，累计播放超过 1200 万。">查看档案 →</button>
+          </div>
+        </article>
+        <article class="author">
+          <div class="avatar" style="background:linear-gradient(135deg,#2d2d3a,#6b6b78)" aria-hidden="true">砚</div>
+          <div>
+            <h3>青砚 <span class="field">新手教学</span></h3>
+            <p class="nums">作品 <b>142</b> · 粉丝 <b>19.7 万</b></p>
+            <p>教学向创作者，说话慢、步骤细，专门为第一次接触精牛榨取玩法的朋友做入门课。她的“三分钟一练”系列被社区称为最不劝退的新手内容。</p>
+            <button class="more" type="button" data-author="青砚：精牛榨取玩法入门教学创作者，擅长把复杂步骤拆成可执行清单，累计帮助超过 6 万名新玩家完成第一次完整练习。">查看档案 →</button>
+          </div>
+        </article>
+        <article class="author">
+          <div class="avatar" style="background:linear-gradient(135deg,#e8a13a,#c8232f)" aria-hidden="true">牧</div>
+          <div>
+            <h3>牧野七 <span class="field">赛事复盘</span></h3>
+            <p class="nums">作品 <b>98</b> · 粉丝 <b>15.2 万</b></p>
+            <p>连续三届榨取挑战赛的现场解说，擅长把比赛中的关键选择还原成通俗讲解。他的复盘视频常被新人当作赛前必看材料。</p>
+            <button class="more" type="button" data-author="牧野七：精牛榨取玩法赛事解说与复盘创作者，三届挑战赛官方解说，擅长在高压对局中定位关键决策点。">查看档案 →</button>
+          </div>
+        </article>
+        <article class="author">
+          <div class="avatar" style="background:linear-gradient(135deg,#3f5d87,#16161c)" aria-hidden="true">唐</div>
+          <div>
+            <h3>唐一半 <span class="field">幕后记录</span></h3>
+            <p class="nums">作品 <b>76</b> · 粉丝 <b>11.8 万</b></p>
+            <p>以纪录片式拍摄记录创作者日常，从选题会到深夜剪辑，呈现精牛榨取玩法内容背后的真实工作状态，是这个社区里少见的慢节奏栏目。</p>
+            <button class="more" type="button" data-author="唐一半：幕后记录类创作者，用纪录片方式呈现精牛榨取玩法内容生产流程，作品以真实、温暖见长。">查看档案 →</button>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 用户口碑 -->
+  <section class="sec" id="reviews" aria-labelledby="revTitle" style="padding-top:0">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <p class="kicker">Reviews</p>
+          <h2 id="revTitle">用户口碑：精牛榨取玩法的真实反馈</h2>
+          <p>评分摘要与短评并列，所有评价来自站内真实观看记录，用于持续改进内容品质。</p>
+        </div>
+      </div>
+
+      <div class="score-bar">
+        <div class="score-big">4.8<small> / 5</small></div>
+        <div class="score-dim">
+          <span>内容专业度 <b>4.9</b></span>
+          <span>讲解清晰度 <b>4.8</b></span>
+          <span>画质与制作 <b>4.7</b></span>
+          <span>社区氛围 <b>4.9</b></span>
+        </div>
+        <button class="btn btn-line" type="button" data-modal="reviewModal" style="margin-left:auto">写评价</button>
+      </div>
+
+      <div class="comments-wrap">
+        <article class="cm">
+          <div class="top"><span class="ava" style="background:#c8232f">林</span><span class="who">林间小径</span><span class="when">3 天前</span></div>
+          <p class="stars">★★★★★</p>
+          <p>跟着第一节节奏课练了一周，成功率从三成涨到六成。最打动我的是讲解不糊弄，把“为什么”说清楚了，不是只让你照抄。</p>
+        </article>
+        <article class="cm">
+          <div class="top"><span class="ava" style="background:#3f5d87">陈</span><span class="who">陈旧的键盘</span><span class="when">5 天前</span></div>
+          <p class="stars">★★★★☆</p>
+          <p>版本解读更新很及时，官方发布第二天就有拆解视频。唯一的小建议是希望多做一些短时长的切片，通勤时看长片有点吃力。</p>
+        </article>
+        <article class="cm">
+          <div class="top"><span class="ava" style="background:#6b4a8c">苏</span><span class="who">苏打水加冰</span><span class="when">1 周前</span></div>
+          <p class="stars">★★★★★</p>
+          <p>作为完全的新手，本来担心看不懂，结果青砚的三分钟一练真的不劝退。现在我也能在社区里回答别人的问题了，很有成就感。</p>
+        </article>
+        <article class="cm">
+          <div class="top"><span class="ava" style="background:#2d6b5a">赵</span><span class="who">赵四号的夜班</span><span class="when">1 周前</span></div>
+          <p class="stars">★★★★★</p>
+          <p>赛事复盘真的顶。去年看比赛只觉得快，看完牧野七的讲解才知道每一步都有理由。今年报名了新人组，希望别第一轮就出局。</p>
+        </article>
+        <article class="cm">
+          <div class="top"><span class="ava" style="background:#a8632a">何</span><span class="who">何处不相逢</span><span class="when">2 周前</span></div>
+          <p class="stars">★★★★☆</p>
+          <p>画质确实是高清，投屏看细节也清楚。希望专题课的进度能再快一点点，等更新的日子有点难熬。</p>
+        </article>
+        <article class="cm">
+          <div class="top"><span class="ava" style="background:#8c2f4a">周</span><span class="who">周末不加班</span><span class="when">2 周前</span></div>
+          <p class="stars">★★★★★</p>
+          <p>喜欢唐一半的幕后记录，剪辑室那期反复看了三遍。原来一条二十分钟的正片要准备这么久，对创作者多了很多理解。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 企业动态 + FAQ -->
+  <section class="sec" id="news" aria-labelledby="newsTitle" style="padding-top:0">
+    <div class="wrap">
+      <div class="aux-grid">
+        <div>
+          <div class="sec-head" style="margin-bottom:16px">
+            <div>
+              <p class="kicker">Updates</p>
+              <h2 id="newsTitle" style="font-size:25px">企业动态与官方发布</h2>
+            </div>
+          </div>
+          <ul class="news">
+            <li>
+              <time datetime="2026-12-01">12-01</time>
+              <div><h3>冬季版本全流程拆解上下两集上线</h3><p>时长 41 分钟，含时间轴速查表，可在详情页下载。</p></div>
+            </li>
+            <li>
+              <time datetime="2026-11-24">11-24</time>
+              <div><h3>第四届榨取挑战赛报名开启</h3><p>新人组与专业组同时开放，报名截止 12 月 20 日。</p></div>
+            </li>
+            <li>
+              <time datetime="2026-11-16">11-16</time>
+              <div><h3>创作者扶持计划第三期公示</h3><p>本期共 28 位创作者通过认证，获得制作资源支持。</p></div>
+            </li>
+            <li>
+              <time datetime="2026-11-05">11-05</time>
+              <div><h3>精牛榨取玩法官网内容规范更新</h3><p>进一步明确原创与正版要求，保护创作者权益。</p></div>
+            </li>
+          </ul>
+        </div>
+
+        <div id="faq">
+          <div class="sec-head" style="margin-bottom:16px">
+            <div>
+              <p class="kicker">FAQ</p>
+              <h2 style="font-size:25px">帮助中心</h2>
+            </div>
+          </div>
+          <details class="faq" open>
+            <summary>精牛榨取玩法适合完全没有基础的人吗？</summary>
+            <p>适合。我们的入门专题从节奏感知开始，每集控制在十分钟以内，配合三分钟练习法，大多数人一周内可以完成第一次完整流程。</p>
+          </details>
+          <details class="faq">
+            <summary>视频内容可以下载离线观看吗？</summary>
+            <p>官网提供高清正片的离线下载入口，仅限个人学习使用。下载请在内容详情页操作，并遵守内容规范。</p>
+          </details>
+          <details class="faq">
+            <summary>如何参加榨取挑战赛？</summary>
+            <p>在赛事专题页提交报名信息，选择新人组或专业组。报名后你会收到赛程说明与统一的地图配置，初赛按指定时间在线进行。</p>
+          </details>
+          <details class="faq">
+            <summary>投稿需要满足什么要求？</summary>
+            <p>内容需为原创，画面清晰、讲解完整，时长建议 8 分钟以上。通过初审后我们会安排编辑对接，提供制作与发布建议。</p>
+          </details>
+          <details class="faq">
+            <summary>为什么同一条路线别人用起来更稳？</summary>
+            <p>路线只是框架，稳定性来自对余量的判断。建议先看解析专题里的三层判断，再回头练习，往往会发现自己的问题在起手阶段。</p>
+          </details>
+          <details class="faq">
+            <summary>网站会持续更新吗？</summary>
+            <p>会。我们保持每周至少两更的节奏，官方发布与赛事节点会额外增加内容，更新日志在动态区同步公示。</p>
+          </details>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 投稿 CTA -->
+  <section class="sec" id="submit" style="padding-top:0">
+    <div class="wrap">
+      <div class="cta">
+        <div>
+          <h2>把你的精牛榨取玩法经验留在社区</h2>
+          <p>无论是第一次完整练习的记录，还是打磨半年的路线方案，这里都欢迎。原创内容经过审核后会获得推荐位与制作资源支持。</p>
+        </div>
+        <div style="display:flex;gap:12px;flex-wrap:wrap">
+          <button class="btn btn-white" type="button" data-modal="submitModal">立即投稿</button>
+          <button class="btn btn-line" type="button" data-copy style="border-color:#fff;color:#fff">复制本站链接</button>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div class="foot-brand">
+        <b>精牛榨取玩法</b>
+        <p>精牛榨取玩法官方网站 · 企业级原创视频内容平台。坚持原创、正版、高清的内容标准，与社区创作者一起把兴趣做成长期手艺。</p>
+      </div>
+      <div>
+        <h4>内容</h4>
+        <ul>
+          <li><a href="#featured">本季精选</a></li>
+          <li><a href="#topics">专题企划</a></li>
+          <li><a href="#explain">玩法解析</a></li>
+          <li><a href="#creators">创作者矩阵</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>社区</h4>
+        <ul>
+          <li><a href="#reviews">用户口碑</a></li>
+          <li><a href="#news">企业动态</a></li>
+          <li><a href="#faq">帮助中心</a></li>
+          <li><a href="#submit">创作投稿</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>关于</h4>
+        <ul>
+          <li><a href="#explain">品牌故事</a></li>
+          <li><a href="#topics">赛事报名</a></li>
+          <li><a href="#faq">内容规范</a></li>
+          <li><a href="#top">回到顶部</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 精牛榨取玩法官方网站 · 版权所有 · 持续运营中</span>
+      <span>用户至上 · 内容生态 · 值得信赖 &nbsp;|&nbsp; 备案号：示例备案 00000000 号</span>
+    </div>
+  </div>
+</footer>
+
+<button id="backTop" type="button" aria-label="回到顶部">↑</button>
+<div id="toast" role="status" aria-live="polite"></div>
+
+<!-- 投稿弹窗 -->
+<div class="modal" id="submitModal" role="dialog" aria-modal="true" aria-labelledby="submitTitle">
+  <div class="modal-card">
+    <button class="modal-close" type="button" aria-label="关闭" data-close>×</button>
+    <h3 id="submitTitle">投稿到精牛榨取玩法</h3>
+    <p class="sub">留下作品简介与联系方式，编辑会在 3 个工作日内回复。</p>
+    <textarea placeholder="例如：30 秒起手节奏的稳定练习方法，含三段对照记录……" aria-label="作品简介"></textarea>
+    <button class="btn btn-dark send" type="button" data-send>提交投稿</button>
+  </div>
+</div>
+
+<!-- 评价弹窗 -->
+<div class="modal" id="reviewModal" role="dialog" aria-modal="true" aria-labelledby="reviewTitle">
+  <div class="modal-card">
+    <button class="modal-close" type="button" aria-label="关闭" data-close>×</button>
+    <h3 id="reviewTitle">写下你的使用评价</h3>
+    <p class="sub">你的反馈会用于改进内容与产品体验。</p>
+    <textarea placeholder="说说哪一期内容帮到了你，或希望我们补充什么……" aria-label="评价内容"></textarea>
+    <button class="btn btn-dark send" type="button" data-send>发布评价</button>
+  </div>
+</div>
+
+<!-- 作者弹窗 -->
+<div class="modal" id="authorModal" role="dialog" aria-modal="true" aria-labelledby="authorTitle">
+  <div class="modal-card">
+    <button class="modal-close" type="button" aria-label="关闭" data-close>×</button>
+    <h3 id="authorTitle">创作者档案</h3>
+    <p class="sub">认证创作者 · 精牛榨取玩法官方内容平台</p>
+    <p id="authorText" style="font-size:14px;color:#3a3a45"></p>
+  </div>
+</div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* Toast */
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function toast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('on');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('on'); }, 2200);
+  }
+
+  /* 移动端导航 */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.setAttribute('aria-label', open ? '收起导航菜单' : '展开导航菜单');
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && mainNav.classList.contains('open')){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* 搜索反馈 */
+  var searchHint = document.getElementById('searchHint');
+  window.doSearch = function(e){
+    if(e) e.preventDefault();
+    var q = document.getElementById('q').value.trim();
+    if(!q){
+      searchHint.textContent = '试试输入“节奏”“新手”“赛事”等关键词。';
+    }else{
+      searchHint.innerHTML = '已为你检索“<b>' + q.replace(/[<>&]/g,'') + '</b>”，共有 12 条相关精牛榨取玩法内容，可前往精选与专题区查看。';
+    }
+    searchHint.classList.add('on');
+    return false;
+  };
+
+  /* 点赞 / 收藏 */
+  document.addEventListener('click', function(e){
+    var like = e.target.closest('.act.like');
+    if(like){
+      var n = parseInt(like.getAttribute('data-n'), 10) || 0;
+      var on = like.classList.toggle('on');
+      var now = on ? n + 1 : n;
+      like.setAttribute('aria-pressed', on ? 'true' : 'false');
+      like.textContent = (on ? '♥ ' : '♡ ') + '点赞 ' + now.toLocaleString('en-US');
+      return;
+    }
+    var save = e.target.closest('.act.save');
+    if(save){
+      var s = save.classList.toggle('on');
+      save.setAttribute('aria-pressed', s ? 'true' : 'false');
+      save.textContent = s ? '★ 已收藏' : '☆ 收藏';
+      toast(s ? '已加入收藏，可在个人中心查看' : '已取消收藏');
+      return;
+    }
+  });
+
+  /* 数字滚动 */
+  var counters = document.querySelectorAll('[data-count]');
+  function runCount(el){
+    var target = parseInt(el.getAttribute('data-count'), 10) || 0;
+    var suffix = el.querySelector('span') ? el.querySelector('span').outerHTML : '';
+    var start = null, dur = 1200;
+    function step(ts){
+      if(!start) start = ts;
+      var p = Math.min((ts - start) / dur, 1);
+      var eased = 1 - Math.pow(1 - p, 3);
+      el.innerHTML = Math.round(target * eased).toLocaleString('en-US') + suffix;
+      if(p < 1) requestAnimationFrame(step);
+    }
+    requestAnimationFrame(step);
+  }
+  if('IntersectionObserver' in window){
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){ runCount(en.target); io.unobserve(en.target); }
+      });
+    }, {threshold:.5});
+    counters.forEach(function(c){ io.observe(c); });
+  }else{
+    counters.forEach(runCount);
+  }
+
+  /* 弹窗控制 */
+  var lastFocus = null;
+  function openModal(id){
+    var m = document.getElementById(id);
+    if(!m) return;
+    lastFocus = document.activeElement;
+    m.classList.add('on');
+    var f = m.querySelector('textarea, button');
+    if(f) f.focus();
+  }
+  function closeModal(m){
+    m.classList.remove('on');
+    if(lastFocus) lastFocus.focus();
+  }
+  document.addEventListener('click', function(e){
+    var opener = e.target.closest('[data-modal]');
+    if(opener){ openModal(opener.getAttribute('data-modal')); return; }
+    if(e.target.closest('[data-close]')){ closeModal(e.target.closest('.modal')); return; }
+    if(e.target.classList.contains('modal')){ closeModal(e.target); return; }
+    if(e.target.closest('[data-send]')){
+      closeModal(e.target.closest('.modal'));
+      toast('已提交，感谢你的参与');
+      return;
+    }
+    var au = e.target.closest('[data-author]');
+    if(au){
+      document.getElementById('authorText').textContent = au.getAttribute('data-author');
+      openModal('authorModal');
+    }
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape'){
+      var open = document.querySelector('.modal.on');
+      if(open) closeModal(open);
+    }
+  });
+
+  /* 复制链接 */
+  async function copyLink(){
+    var url = window.location.href;
+    try{
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        await navigator.clipboard.writeText(url);
+      }else{
+        var ta = document.createElement('textarea');
+        ta.value = url; ta.style.position='fixed'; ta.style.opacity='0';
+        document.body.appendChild(ta); ta.select();
+        document.execCommand('copy');
+        document.body.removeChild(ta);
+      }
+      toast('链接已复制，欢迎分享给同好');
+    }catch(err){
+      toast('复制失败，可手动长按地址栏复制');
+    }
+  }
+  document.addEventListener('click', function(e){
+    if(e.target.closest('[data-copy]')) copyLink();
+  });
+
+  /* 回到顶部 */
+  var backTop = document.getElementById('backTop');
+  window.addEventListener('scroll', function(){
+    backTop.classList.toggle('on', window.scrollY > 640);
+  }, {passive:true});
+  backTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+  </html>
